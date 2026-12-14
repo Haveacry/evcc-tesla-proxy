@@ -81,6 +81,9 @@ case ${EVCC_VERSION} in
 	0.31[6-7].*)
 		PATCHFILE=evcc-tesla-proxy-0.317.2.patch
 		;; 
+        0.31[89].*|0.320.*)
+                PATCHFILE=evcc-tesla-proxy-0.320.0.patch
+		;;
         *)
                 PATCHFILE=evcc-tesla-proxy-nightly.patch
                 ;;

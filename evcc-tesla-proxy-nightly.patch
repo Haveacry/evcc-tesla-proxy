@@ -6,17 +6,17 @@
 
         The specific configuration and the actual usable functionality depend on the charger model and its software.
 !   evcc: ["sponsorship", "skiptest"]
+  protocols: [ocpp]
   params:
     - preset: ocpp
-    - name: autostart
 --- 47,53 ----
         * Local network connection
 
         The specific configuration and the actual usable functionality depend on the charger model and its software.
 ! #  evcc: ["sponsorship", "skiptest"]
+  protocols: [ocpp]
   params:
     - preset: ocpp
-    - name: autostart
 *** evcc/templates/definition/charger/ocpp-wallbox.yaml      2024-08-21 07:11:45.964372238 +0800
 --- evcc/templates/definition/charger/ocpp-wallbox.yaml.new  2024-08-21 07:10:48.775203340 +0800
 ***************
